@@ -1,6 +1,6 @@
 # Ay'Clean
 
-> Ay'Clean est une entreprise de nettoyage professionnel basée à Liège (Belgique), spécialisée dans le ménage de gîtes, appartements Airbnb et locations de vacances, à Liège et alentours : Verviers, Spa, Theux, Aywaille, Esneux et Huy.
+> Ay'Clean est une entreprise de nettoyage professionnel basée à Liège (Belgique), spécialisée dans le ménage de gîtes, appartements Airbnb et locations de vacances, à Liège et alentours : Herstal, Saint-Nicolas, Seraing, Ans, Chaudfontaine, Verviers, Spa, Theux, Aywaille, Esneux et Huy.
 
 Services : ménage complet entre deux séjours, gestion du linge (changement des draps et serviettes), nettoyage des chambres, salles de bain et cuisine, remise en état, logement prêt pour le check-in. Devis gratuit et sans engagement. Disponible 7j/7, de 8h à 20h.
 
@@ -15,3 +15,8 @@ Contact : 0465 38 04 18 · contact@ayclean.be · BCE 1039.628.578 · 4000 Liège
 - [Nettoyage Airbnb à Aywaille](https://www.ayclean.be/nettoyage-airbnb-aywaille/)
 - [Nettoyage Airbnb à Esneux](https://www.ayclean.be/nettoyage-airbnb-esneux/)
 - [Nettoyage Airbnb à Huy](https://www.ayclean.be/nettoyage-airbnb-huy/)
+- [Nettoyage Airbnb à Herstal](https://www.ayclean.be/nettoyage-airbnb-herstal/)
+- [Nettoyage Airbnb à Saint-Nicolas](https://www.ayclean.be/nettoyage-airbnb-saint-nicolas/)
+- [Nettoyage Airbnb à Seraing](https://www.ayclean.be/nettoyage-airbnb-seraing/)
+- [Nettoyage Airbnb à Ans](https://www.ayclean.be/nettoyage-airbnb-ans/)
+- [Nettoyage Airbnb à Chaudfontaine](https://www.ayclean.be/nettoyage-airbnb-chaudfontaine/)
