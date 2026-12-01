@@ -363,3 +363,16 @@ select.input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
  .hero-actions .btn{width:100%;justify-content:center}
 }
 .reply-note a{font-weight:700;color:var(--cyan-deep);text-underline-offset:3px}
+
+/* Guides */
+.article{max-width:760px}
+.article h2{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 14px}
+.article h2:first-child{margin-top:0}
+.article p,.article li{font-size:1.06rem;line-height:1.7;color:var(--ink-2)}
+.article ul,.article ol{padding-left:1.3em;margin:0 0 8px}
+.article li{margin:.4em 0}
+.tbl-wrap{overflow-x:auto;margin:18px 0}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.tbl th,.tbl td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl thead th{background:var(--paper);font-size:.9rem}
+.tbl tbody th{font-weight:700}
