@@ -154,7 +154,6 @@ h1.rise,.lead.rise{opacity:1;transform:none;animation:none}
 .ba-tab{font:inherit;font-weight:600;font-size:.95rem;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:all .25s}
 .ba-tab:hover{border-color:var(--ink)}
 .ba-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.ba-note{font-size:.85rem;color:var(--muted)}
 .ba-panel[hidden]{display:none}
 .ba-panel figure{margin:0}
 .compare{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow);background:var(--mist);user-select:none;-webkit-user-select:none;touch-action:pan-y;--pos:50%}
@@ -296,8 +295,6 @@ select.input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .footer a:hover{color:var(--cyan)}
 .footer-about p{color:var(--muted);margin-top:16px;max-width:22rem}
 .footer-bottom{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:.85rem}
-.credits{font-size:.78rem;color:var(--muted);margin-top:14px;line-height:1.7}
-.credits a{color:var(--muted);text-decoration:underline}
 @media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
 
